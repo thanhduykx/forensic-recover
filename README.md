@@ -10,7 +10,6 @@
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20iOS-0284c7)](#capability-matrix)
 [![100% Offline](https://img.shields.io/badge/Network-100%25%20Offline%20%2F%20Zero%20Cloud-10b981)](#forensic-safety-guarantees)
 [![Read-Only Lock](https://img.shields.io/badge/Source%20I%2FO-Strictly%20Read--Only-059669)](#forensic-safety-guarantees)
-[![CI](https://github.com/thanhduykx/forensic-recover/actions/workflows/ci.yml/badge.svg)](https://github.com/thanhduykx/forensic-recover/actions/workflows/ci.yml)
 [![License: MIT / Apache-2.0](https://img.shields.io/badge/License-MIT%20%2F%20Apache--2.0-blue)](LICENSE)
 
 [Quick Start](#-quick-start) • [Architecture](#-architecture) • [Capability Matrix](#-capability-matrix) • [Build from Source](#-build-from-source) • [Tiếng Việt](#-hướng-dẫn-nhanh--tiếng-việt)
