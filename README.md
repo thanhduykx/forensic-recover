@@ -205,7 +205,6 @@ forensic-recover/
 │   ├── desktop/                    # 3-step Vite + TypeScript UI & Tauri v2 backend (`src-tauri`)
 │   ├── android/                    # Kotlin Jetpack Compose client (minSdk 26, ForegroundService, JNI)
 │   └── ios/                        # SwiftUI client (iOS 15+, PhotoKit/Cache, Companion, Jailbreak)
-├── .github/workflows/              # CI matrix & release artifact workflows
 ├── codemagic.yaml                  # macOS M2 unsigned IPA build workflow
 └── LICENSE                         # MIT License
 ```
