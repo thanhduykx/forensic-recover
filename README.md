@@ -215,3 +215,11 @@ forensic-recover/
 
 Contributions, format validators, additional filesystem parsers, and bug reports are very welcome!
 If this project helped you recover data or learn digital forensics internals, consider giving it a **⭐ Star** on GitHub!
+
+
+<!-- thanhduykx-authorship -->
+## Authorship & Copyright
+
+**Thanh Duy-Steve Author** · [@thanhduykx](https://github.com/thanhduykx)
+
+Attribution and copyright information for original contributions is available in [AUTHORSHIP.md](AUTHORSHIP.md).
