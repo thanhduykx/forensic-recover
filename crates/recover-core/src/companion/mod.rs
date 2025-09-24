@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 pub mod adb;
 pub mod ios_backup;
 pub mod sqlite_ro;

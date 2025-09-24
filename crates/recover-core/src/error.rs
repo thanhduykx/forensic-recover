@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 use thiserror::Error;
 
 /// Core error type for forensic recovery operations.

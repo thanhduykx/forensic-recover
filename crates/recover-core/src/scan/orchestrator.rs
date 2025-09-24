@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 use crate::carve::confidence::{score_candidate, BlockAnomalyTracker, ConfidenceInput};
 use crate::carve::rules::SignatureDatabase;
 use crate::carve::validators::{validate_by_ref, ValidationResult};

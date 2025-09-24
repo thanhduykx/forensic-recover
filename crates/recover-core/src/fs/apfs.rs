@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 use crate::error::{RecoverError, Result};
 use crate::fs::{read_u32_le, read_u64_le, FsParseOutput};
 use crate::io::SafeChunkReader;

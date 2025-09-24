@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 use crate::carve::validators::ValidationResult;
 use crate::models::{ConfidenceLevel, RecoveryMethod};
 

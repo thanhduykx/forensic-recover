@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 use serde::{Deserialize, Serialize};
 
 /// Contiguous byte range on the source block device or image.

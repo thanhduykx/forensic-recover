@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 use crate::carve::validators::{validate_jpeg, validate_png, validate_zip_ooxml, ValidationResult};
 use crate::fs::AllocationBitmap;
 use crate::io::SafeChunkReader;

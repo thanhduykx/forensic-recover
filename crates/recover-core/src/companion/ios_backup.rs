@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 use crate::carve::validators::{validate_by_ref, ValidationResult};
 use crate::carve::{carve_chunk, SignatureDatabase};
 use crate::companion::sqlite_ro::ReadOnlySqlite;

@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 use crate::carve::bifragment::attempt_bifragment_recovery;
 use crate::carve::confidence::score_candidate;
 use crate::carve::confidence::ConfidenceInput;
