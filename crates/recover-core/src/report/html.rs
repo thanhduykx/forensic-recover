@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 use crate::error::{RecoverError, Result};
 use crate::models::{ConfidenceLevel, RecoveredItem, ScanSession};
 use serde::Serialize;

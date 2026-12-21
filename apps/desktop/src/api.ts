@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 export type ConfidenceLevel = "high" | "medium" | "low";
 export type FileFamily = "image" | "video" | "document" | "archive" | "media";
 

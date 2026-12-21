@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 package com.forensic.recover.root
 
 import com.forensic.recover.bridge.NativeRecoveryBridge

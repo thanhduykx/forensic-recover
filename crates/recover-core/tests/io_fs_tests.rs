@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 use recover_core::fs::apfs::apfs_fletcher64;
 use recover_core::fs::detect_and_parse_fs;
 use recover_core::io::{

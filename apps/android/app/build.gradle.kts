@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")

@@ -1,3 +1,4 @@
+// Copyright (c) Thanh Duy-Steve Author (@thanhduykx) - original contributions. https://github.com/thanhduykx
 use crc32fast::Hasher as Crc32;
 use flate2::write::DeflateEncoder;
 use flate2::Compression;
